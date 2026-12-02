@@ -1,0 +1,160 @@
+E-COMMERCE ORDER MANAGEMENT SYSTEM
+
+PROGRAMMING LANGUAGE: VISUAL BASIC
+
+PHASE ONE: VARIABLE NAMING
+
+========================================
+
+1. LOGIN MODULE
+   ========================================
+
+Dim emailAddress As String
+' Stores the user's email address. String is used because an email contains letters and symbols.
+
+Dim password As String
+' Stores the password entered by the user. String is used because passwords contain characters and numbers.
+
+Dim userRole As String
+' Stores the type of user, for example Admin or Customer.
+
+Dim isLoggedIn As Boolean
+' Checks whether the user has logged in or not. Boolean is used because the answer is either True or False.
+
+Dim loginAttempts As Integer
+' Counts how many times a user has tried to log in. Integer is used because attempts are whole numbers.
+
+========================================
+2. CUSTOMER MANAGEMENT MODULE
+
+Dim customerId As Integer
+' Stores the customer's identification number.
+
+Dim firstName As String
+' Stores the customer's first name because names are text.
+
+Dim lastName As String
+' Stores the customer's surname.
+
+Dim phoneNumber As String
+' Stores the customer's phone number. String is used instead of Integer because phone numbers may start with zero or contain +254. We do not perform calculations using phone numbers.
+
+Dim customerEmail As String
+' Stores the customer's email address.
+
+Dim customerAddress As String
+' Stores the customer's home or delivery address because it contains both letters and numbers.
+
+========================================
+3. PRODUCT MANAGEMENT MODULE
+
+Dim productId As Integer
+' Stores the product identification number.
+
+Dim productName As String
+' Stores the name of the product.
+
+Dim productDescription As String
+' Stores details about the product.
+
+Dim unitPrice As Decimal
+' Stores the price of one product. Decimal is used because prices may have decimal points.
+
+Dim stockQuantity As Integer
+' Stores the number of products available in stock.
+
+Dim isProductAvailable As Boolean
+' Checks whether a product is available for sale or not.
+
+========================================
+4. SHOPPING CART MODULE
+
+Dim cartId As Integer
+' Stores the shopping cart identification number.
+
+Dim cartItemCount As Integer
+' Counts the number of items added to the cart.
+
+Dim selectedProductId As Integer
+' Stores the ID of the product selected by the customer.
+
+Dim selectedQuantity As Integer
+' Stores the number of units the customer wants to buy.
+
+Dim cartTotal As Decimal
+' Stores the total cost of all items in the shopping cart.
+
+========================================
+5. ORDER MANAGEMENT MODULE
+
+Dim orderId As Integer
+' Stores the order identification number.
+
+Dim orderDate As DateTime
+' Records the date and time when the customer places an order.
+
+Dim orderStatus As String
+' Stores the current order status, such as Pending, Processing or Delivered.
+
+Dim orderTotal As Decimal
+' Stores the total amount of money for an order.
+
+Dim deliveryAddress As String
+' Stores the address where the order should be delivered.
+
+Dim trackingNumber As String
+' Stores the delivery tracking number. String is used because tracking numbers may contain letters and numbers.
+
+========================================
+6. PAYMENT MANAGEMENT MODULE
+
+Dim paymentId As Integer
+' Stores the payment identification number.
+
+Dim paymentMethod As String
+' Stores the method used to make payment, such as M-Pesa, Cash or Card.
+
+Dim amountPaid As Decimal
+' Stores the amount of money paid by the customer.
+
+Dim paymentDate As DateTime
+' Records the date and time when payment is made.
+
+Dim paymentSuccessful As Boolean
+' Checks whether the payment was successful or not.
+
+========================================
+7. ADMINISTRATION AND REPORTING MODULE
+
+Dim adminId As Integer
+' Stores the administrator's identification number.
+
+Dim adminUsername As String
+' Stores the username used by the administrator to access the system.
+
+Dim isAdminActive As Boolean
+' Checks whether the administrator's account is active or not.
+
+Dim reportStartDate As DateTime
+' Stores the starting date used when preparing system reports.
+
+========================================
+SUMMARY OF DATA TYPES
+
+1. STRING
+   Used to store text such as names, addresses, emails, phone numbers and usernames.
+
+2. INTEGER
+   Used to store whole numbers such as IDs, quantities and counts.
+
+3. DECIMAL
+   Used to store money values such as product prices, order totals and payments.
+
+4. BOOLEAN
+   Used where the result can only be True or False.
+
+5. DATETIME
+   Used to store dates and time, such as order dates and payment dates.
+
+========================================
+END OF PHASE ONE
