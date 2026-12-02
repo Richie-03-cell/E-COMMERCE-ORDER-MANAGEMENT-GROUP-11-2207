@@ -156,5 +156,3 @@ SUMMARY OF DATA TYPES
 5. DATETIME
    Used to store dates and time, such as order dates and payment dates.
 
-========================================
-END OF PHASE ONE
