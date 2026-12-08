@@ -1,13 +1,13 @@
-E-COMMERCE ORDER MANAGEMENT SYSTEM
+'E-COMMERCE ORDER MANAGEMENT SYSTEM
 
-PROGRAMMING LANGUAGE: VISUAL BASIC
+'PROGRAMMING LANGUAGE: VISUAL BASIC
 
-PHASE ONE: VARIABLE NAMING
+'PHASE ONE: VARIABLE NAMING
 
-========================================
+'========================================
 
-1. LOGIN MODULE
-   ========================================
+'1. LOGIN MODULE
+ '  ========================================
 
 Dim emailAddress As String
 ' Stores the user's email address. String is used because an email contains letters and symbols.
@@ -24,8 +24,8 @@ Dim isLoggedIn As Boolean
 Dim loginAttempts As Integer
 ' Counts how many times a user has tried to log in. Integer is used because attempts are whole numbers.
 
-========================================
-2. CUSTOMER MANAGEMENT MODULE
+'========================================
+'2. CUSTOMER MANAGEMENT MODULE
 
 Dim customerId As Integer
 ' Stores the customer's identification number.
@@ -45,7 +45,7 @@ Dim customerEmail As String
 Dim customerAddress As String
 ' Stores the customer's home or delivery address because it contains both letters and numbers.
 
-========================================
+'========================================
 3. PRODUCT MANAGEMENT MODULE
 
 Dim productId As Integer
@@ -66,8 +66,8 @@ Dim stockQuantity As Integer
 Dim isProductAvailable As Boolean
 ' Checks whether a product is available for sale or not.
 
-========================================
-4. SHOPPING CART MODULE
+'========================================
+'4. SHOPPING CART MODULE
 
 Dim cartId As Integer
 ' Stores the shopping cart identification number.
@@ -84,8 +84,8 @@ Dim selectedQuantity As Integer
 Dim cartTotal As Decimal
 ' Stores the total cost of all items in the shopping cart.
 
-========================================
-5. ORDER MANAGEMENT MODULE
+'========================================
+'5. ORDER MANAGEMENT MODULE
 
 Dim orderId As Integer
 ' Stores the order identification number.
@@ -105,8 +105,8 @@ Dim deliveryAddress As String
 Dim trackingNumber As String
 ' Stores the delivery tracking number. String is used because tracking numbers may contain letters and numbers.
 
-========================================
-6. PAYMENT MANAGEMENT MODULE
+'========================================
+'6. PAYMENT MANAGEMENT MODULE
 
 Dim paymentId As Integer
 ' Stores the payment identification number.
@@ -123,8 +123,8 @@ Dim paymentDate As DateTime
 Dim paymentSuccessful As Boolean
 ' Checks whether the payment was successful or not.
 
-========================================
-7. ADMINISTRATION AND REPORTING MODULE
+'========================================
+'7. ADMINISTRATION AND REPORTING MODULE
 
 Dim adminId As Integer
 ' Stores the administrator's identification number.
@@ -138,21 +138,21 @@ Dim isAdminActive As Boolean
 Dim reportStartDate As DateTime
 ' Stores the starting date used when preparing system reports.
 
-========================================
-SUMMARY OF DATA TYPES
+'========================================
+'SUMMARY OF DATA TYPES
 
-1. STRING
+'1. STRING
    Used to store text such as names, addresses, emails, phone numbers and usernames.
 
-2. INTEGER
+'2. INTEGER
    Used to store whole numbers such as IDs, quantities and counts.
 
-3. DECIMAL
+'3. DECIMAL
    Used to store money values such as product prices, order totals and payments.
 
-4. BOOLEAN
+'4. BOOLEAN
    Used where the result can only be True or False.
 
-5. DATETIME
+'5. DATETIME
    Used to store dates and time, such as order dates and payment dates.
-
+   
